@@ -1,6 +1,7 @@
 import sys
 import time
 import os
+os.environ['WDM_SSL_VERIFY'] = '0'
 import sqlite3
 from datetime import date, datetime
 
